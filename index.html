@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>전기의 비밀</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <button class="nav-arrow left" onclick="goToPreviousPage()" id="prevBtn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+            </svg>
+        </button>
+        <div class="header-title">The secret of the Electricity</div>
+        <button class="nav-arrow right" onclick="goToNextPage()" id="nextBtn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-container">
+        <!-- Page 1: Welcome -->
+        <div class="page active" id="page1">
+            <div class="page-content first-page">
+                <p class="subtitle-large">The secret of the Electricity</p>
+                
+                <div class="intro-box">
+                    <img src="Img/intro-image.png" alt="Children learning language" class="intro-image">
+                    <h2 class="question-title">Learn Korean like a child?</h2>
+                    <p>Children don't memorize grammar books or vocabulary lists. <br>They listen to people around them, copy the sounds, and naturally learn their first language.</p>
+                </div>
+
+                <div class="intro-box">
+                    <img src="Img/whyaloud.png" alt="Reading aloud" class="intro-image">
+                    <h2 class="question-title">Why read out loud?</h2>
+                    <p>Korean is also about sounds. <br>If you only read with your eyes, your listening and speaking will never improve. This app helps you learn Korean rhythm by reading aloud.</p>
+                </div>
+
+                <div class="intro-box">
+                    <img src="Img/whyStory.png" alt="Learning through stories" class="intro-image">
+                    <h2 class="question-title">Why learn through stories?</h2>
+                    <p>Complete stories with short sentences help you experience emotions and situations together. Our brains remember stories better.</p>
+                </div>
+
+                <div class="intro-box">
+                    <img src="Img/5reason.png" alt="5-step reading method" class="intro-image">
+                    <h2 class="question-title">5-Step Reading Method</h2>
+                    <ul class="method-list">
+                        <li><strong>Step 1:</strong> Listen and read the whole story</li>
+                        <li><strong>Step 2:</strong> Listen and read story parts</li>
+                        <li><strong>Step 3:</strong> Learn vocabulary and grammar</li>
+                        <li><strong>Step 4:</strong> Check understanding and culture</li>
+                        <li><strong>Step 5:</strong> Test your speaking skills</li>
+                    </ul>
+                </div>
+
+                <button class="start-button" onclick="goToPage(2)">Start the Story</button>
+            </div>
+        </div>
+
+        <!-- Page 2: Reading - 전체 스토리 -->
+        <div class="page" id="page2">
+            <div class="page-content">
+                <h1 class="story-title">전기의 비밀</h1>
+                
+                <!-- Entire Story -->
+                <div class="entire-story">
+                    <div class="entire-header">
+                        <button class="play-button large" onclick="playEntireAudio()">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="entire-title">전체 이야기</span>
+                    </div>
+                    <div class="entire-text">
+                        <p>"지지직~ 지지직~" <br>잔잔한 노래를 들려주던 라디오마저 <br>곯아떨어진 것 같아요.<br>깊은 밤이에요.</p>
+                        
+                        <p>"드르르릉~ 쿠울쿨~" 집 안이 불빛 하나 없이 깜깜해요.<br>벽에 깊이 박힌 냉장고의 코 고는 소리만 들려요.<br>푸르스름한 형광등도 눈을 감고 졸고 있어요.</p>
+                        
+                        <img src="Img/dizzy.png" alt="졸고 있는 형광등" class="story-image">
+                        
+                        <p>"아음~, 나도 이제 자야겠어. 그럼 모두 안녕~"<br>전기가 인사를 하자, 창문 너머 가로등이 졸음에 겨운 듯 두세 번 깜박이다 꺼졌어요.<br>방 안은 더욱더 깜깜해졌어요.</p>
+                        
+                        <p>"자꾸 가슴 좀 열지 마. 음……. 드르릉 쿨~ <br>얼음을 얼릴 수가 없잖아! 쿠울쿨~"<br>냉장고가 꿈을 꾸는지 잠꼬대를 해요.</p>
+                        
+                        <p>전기의 힘으로 움직이던 친구들이 모두 잠들자 <br>전기도 잘 준비를 했어요.<br>하루 종일 푹푹 찌는 더위를 식히려고 돌아다녀서인지 전기는 무척 피곤했어요.</p>
+                        
+                        <p>'아, 피곤해. 그런데 왜 잠이 오지 않을까?'<br>친구들이 모두 잠들어 있는 밤 <br>전기는 잠이 오지 않았어요.<br>머리에 열이 조금 나기도 하고…. <br>감기 기운도 있는 것 같았어요.</p>
+                        
+                        <img src="Img/signofcold.png" alt="감기 기운" class="story-image">
+                        
+                        <p>'그래도 쉬니까 좋다.'<br>전기는 모두가 잠들고 나서 쉬는 <br>이 시간을 참 좋아했어요.<br>눈을 뜨고 있을 땐 듣지 못하던 소리를 들으며 <br>전기는 생각에 잠겼어요.</p>
+                        
+                        <p>'내일부터 에어컨이 더 자주 와달라고 했지. <br>냉장고와 세탁기도 더 많이 필요하다던데….'<br>푹푹 찌는 더위 때문에 전기는 하루 종일 정말 바빴어요.</p>
+                        
+                        <p>'지난겨울에도 추워서 할 일이 많았는데….<br>밤새 온풍기를 돌리다가 가로등을 밝히고,<br>밥솥에 아침밥을 하고. <br>침대 매트를 따뜻하게 데우고 세탁기를 돌려야 했지….<br>그때 일이 많아 잘 쉬지 못한 데다 날이 너무 추워 <br>감기에 된통 걸렸는데….'</p>
+                        
+                        <p>감기를 앓던 생각을 하니 전기는 힘이 쭉 빠졌어요.</p>
+                        
+                        <p>'나는 왜 쉴 틈이 없는 거지?'<br>'나도 누군가의 품에 안겨 편히 쉬고 싶어…'</p>
+                        
+                        <img src="Img/embraced.png" alt="안겨 쉬고 싶은 전기" class="story-image">
+                        
+                        <p>다음 날 새벽 전기는 어제보다 더 힘이 없었어요.<br>열이 나는지 온몸이 화끈거렸고 <br>여기저기 욱신욱신 아파왔어요.<br>새벽 거리는 아직 깜깜해요.<br>전기가 필요한 냉장고, 세탁기, 텔레비전 친구들은 <br>모두 잠을 자고 있었어요.</p>
+                        
+                        <p>'아침이 오기 전에 일어나야 해!' <br>아파서 몸을 부르르 떨던 전기는<br>힘이 없이 벽을 잡고 일어났어요.<br>전기의 이마 위로 식은땀이 흘렀어요. <br>찌릿찌릿 부르르르…</p>
+                        
+                        <p>"많이 힘들지?" 파란 불꽃 하나가 <br>전기에게 말을 걸었어요.<br>"어, 너는 누구니?" 전기가 물었어요.<br>"나는 불꽃이야."</p>
+                        
+                        <img src="Img/bluefire.png" alt="파란 불꽃" class="story-image">
+                        
+                        <p>"전기야, 네가 할 수 있는 것은 여기까지야. <br>네가 할 수 있는 일은 다 한 거야.<br>이제 그만 쉬렴." 불꽃이 말했어요.</p>
+                        
+                        <p>'내가 할 수 있는 일? 여기까지? 휴, 정말 그럴까?'<br>전기는 정말 그럴지도 모른다고 생각했어요.</p>
+                        
+                        <p>"그렇지만 오늘은 어제보다 더 더울 텐데.<br>냉장고와 에어컨은 내가 더 많이 필요할 텐데…." <br>전기가 말했어요.</p>
+                        
+                        <p>"네가 이렇게 아픈데. 냉장고와 에어컨에게 <br>더 많은 전기를 어떻게 줄 수 있겠니?<br>너에겐 휴식이 필요해." 불꽃이 전기에게 <br>안쓰러운 눈빛으로 말했어요.</p>
+                        
+                        <img src="Img/aching.png" alt="아픈 전기" class="story-image">
+                        
+                        <p>"불꽃 네 말이 맞는 거 같아! <br>여기까지가 내가 할 수 있는 일인가 봐."<br>전기는 불꽃이 하는 말이 맞다고 생각했어요.</p>
+                        
+                        <p>"그래, 네가 이렇게 아픈 것도,<br>오늘 일이 걱정되는 것도 <br>네가 할 수 없다고 느끼고 있기 때문이야!"<br>불꽃이 탁탁 튀며 말했어요.</p>
+                        
+                        <p>"그래? 만약에 말이야, <br>내가 할 수 없다고 느끼는 것을 해낸다면 <br>어떤 기분일까?"<br>전기가 불꽃에게 물었어요.</p>
+                        
+                        <p>"…어, 그건. 그러니까 말이지…."<br>불꽃은 아무 말도 하지 못했어요.</p>
+                        
+                        <p>'할 수 없다고 생각한 일을 해냈을 땐 어떤 기분일까?'<br>동쪽 하늘이 조금씩 밝아오자 전기는 벌떡 일어났어요.<br>가로등이 반짝! <br>집집마다 불이 반짝반짝! <br>새로운 아침이 시작되었어요.<br>냉장고와 에어컨은 여느 때보다 더 큰 소리를 내며 <br>차가운 바람을 일으키기 시작했어요.</p>
+                        
+                        <img src="Img/dawn.png" alt="새벽이 밝아오는 하늘" class="story-image">
+                    </div>
+                </div>
+
+                <!-- Audio Section 1 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(1)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 1</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>"지지직~ 지지직~" 잔잔한 노래를 들려주던 라디오마저 <br>곯아떨어진 것 같아요.<br>깊은 밤이에요.<br>"드르르릉~ 쿠울쿨~" 집 안이 불빛 하나 없이 깜깜해요.<br>벽에 깊이 박힌 냉장고의 코 고는 소리만 들려요.<br>푸르스름한 형광등도 눈을 감고 졸고 있어요.<br>
+                        <img src="Img/dizzy.png" alt="졸고 있는 형광등" class="story-image"><br>
+                        "아음~, 나도 이제 자야겠어. 그럼 모두 안녕~"<br>전기가 인사를 하자, 창문 너머 가로등이 <br>졸음에 겨운 듯 두세 번 깜박이다 꺼졌어요.<br>방 안은 더욱더 깜깜해졌어요.</p>
+                        <p class="translation">"Bzzzt, bzzzt—" Even the radio that was playing soft music has fallen asleep. It is late night. "Snore… snore…" The house is completely dark without a single light. All you can hear is the refrigerator snoring inside the wall. The bluish fluorescent light is dozing with its eyes closed. "Yawn, I should sleep now. Good night, everyone" When electricity said goodbye, the streetlight outside the window blinked sleepily a few times and then went out. The room became even darker.</p>
+                    </div>
+                </div>
+
+                <!-- Audio Section 2 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(2)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 2</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>"자꾸 가슴 좀 열지 마. 음……. 드르릉 쿨~ <br>얼음을 얼릴 수가 없잖아! 쿠울쿨~"<br>냉장고가 꿈을 꾸는지 잠꼬대를 해요.<br>전기의 힘으로 움직이던 친구들이 모두 잠들자 <br>전기도 잘 준비를 했어요.<br>하루 종일 푹푹 찌는 더위를 식히려고 돌아다녀서인지 <br>전기는 무척 피곤했어요.<br>'아, 피곤해. 그런데 왜 잠이 오지 않을까?'<br>친구들이 모두 잠들어 있는 밤 전기는 잠이 오지 않았어요.<br>머리에 열이 조금 나기도 하고……. <br>감기 기운도 있는 것 같았어요.<br>
+                        <img src="Img/signofcold.png" alt="감기 기운" class="story-image"></p>
+                        <p class="translation">"Don't keep opening the door… snore… I can't freeze the ice! Snore~" The refrigerator seemed to be dreaming and was talking in its sleep. When all the friends that used electricity fell asleep, the electricity also got ready to sleep. After moving around all day to cool the sweltering heat, the electricity was very tired. "Oh, I'm tired. But why can't I fall asleep?" At night, when all the friends were asleep, the electricity couldn't fall asleep. Its head felt a bit hot… It even seemed to have signs of a cold.</p>
+                    </div>
+                </div>
+
+                <!-- Audio Section 3 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(3)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 3</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>'그래도 쉬니까 좋다.'<br>전기는 모두가 잠들고 나서 쉬는 이 시간을 참 좋아했어요.<br>눈을 뜨고 있을 땐 듣지 못하던 소리를 들으며 <br>전기는 생각에 잠겼어요.<br>'내일부터 에어콘이 더 자주 와 달라고 했지.<br>냉장고와 세탁기도 더 많이 필요하다던데…….'<br>푹푹 찌는 더위 때문에 전기는 하루 종일 정말 바빴어요.<br>지난겨울에도 추워서 할 일이 많았는데…. <br>밤새 온풍기를 돌리다가 가로등을 밝히고, <br>밥솥에 아침밥을 하고. <br>침대 매트를 따뜻하게 데우고 <br>세탁기를 돌려야 했지…. <br>그때 일이 많아 잘 쉬지 못한 데다 날이 너무 추워 <br>감기에 된통 걸렸는데…. <br>감기를 앓던 생각을 하니 <br>전기는 힘이 쭉 빠졌어요.<br>'나는 왜 쉴 틈이 없는 거지?'<br>'나도 누군가의 품에 안겨 편히 쉬고 싶어……'<br>
+                        <img src="Img/embraced.png" alt="안겨 쉬고 싶은 전기" class="story-image"></p>
+                        <p class="translation">But it's nice to rest. Jeon-gi really liked this resting time after everyone went to sleep. Hearing sounds it couldn't hear while awake, Jeon-gi fell deep in thought. "The air conditioner said it needs me more often starting tomorrow." "The refrigerator and the washing machine say they need more electricity, too..." Because of the sweltering heat, electricity was really busy all day. "Why I don't ever have time to rest?" "I also want to be in someone's arms and rest comfortably…"</p>
+                    </div>
+                </div>
+
+                <!-- Audio Section 4 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(4)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 4</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>다음 날 새벽 전기는 어제보다 더 힘이 없었어요.<br>열이 나는지 온몸이 화끈거렸고 <br>여기저기 욱신욱신 아파왔어요.<br>새벽 거리는 아직 깜깜해요.<br>전기가 필요한 냉장고, 세탁기, 텔레비전 친구들은 <br>모두 잠을 자고 있었어요.<br>'아침이 오기 전에 일어나야 해!'<br>아파서 몸을 부르르 떨던 전기는 <br>힘이 없이 벽을 잡고 일어났어요.<br>전기의 이마 위로 식은땀이 흘렀어요. 찌릿찌릿 부르르르…</p>
+                        <p class="translation">The next dawn, The electricity was weaker than yesterday. Its whole body felt feverish and ached all over. The streets at dawn were still dark. The refrigerator, washing machine, and television that needed The electricity were all asleep. "I must get up before morning comes!" The Electricity, shivering in pain, held onto the wall to stand up. Cold sweat ran down The electricity's forehead. "Zzzt… trembling…"</p>
+                    </div>
+                </div>
+
+                <!-- Audio Section 5 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(5)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 5</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>"많이 힘들지?" 파란 불꽃 하나가 전기에게 말을 걸었어요.<br>"어, 너는 누구니?" 전기가 물었어요.<br>"나는 불꽃이야."<br>
+                        <img src="Img/bluefire.png" alt="파란 불꽃" class="story-image"><br>
+                        "전기야, 네가 할 수 있는 것은 여기까지야.<br>네가 할 수 있는 일은 다 한 거야. 이제 그만 쉬렴."<br>불꽃이 말했어요.<br>'내가 할 수 있는 일? 여기까지? 휴, 정말 그럴까?'<br>전기는 정말 그럴지도 모른다고 생각했어요.</p>
+                        <p class="translation">"It's really hard, isn't it?" A blue flame spoke to electricity. "Oh, who are you?" electricity asked. "I am a flame." "Electricity, this is as far as you can go. You've done all you could. Now take a rest." The flame said. "What I can do? This is it? Hm, is that really true?" Electricity thought maybe it was true.</p>
+                    </div>
+                </div>
+
+                <!-- Audio Section 6 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(6)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 6</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>"그렇지만 오늘은 어제보다 더 더울 텐데.<br>냉장고와 에어컨은 내가 더 많이 필요할 텐데……."<br>전기가 말했어요.<br>"네가 이렇게 아픈데, 냉장고와 에어컨에게<br>더 많은 전기를 어떻게 줄 수 있겠니?<br>너에겐 휴식이 필요해."<br>
+                        <img src="Img/aching.png" alt="아픈 전기" class="story-image"><br>
+                        불꽃이 전기에게 안쓰러운 눈빛으로 말했어요.<br>"불꽃 네 말이 맞는 거 같아! <br>여기까지가 내가 할 수 있는 일인가 봐."<br>전기는 불꽃이 하는 말이 맞다고 생각했어요.</p>
+                        <p class="translation">"But today will be hotter than yesterday. The refrigerator and the air conditioner will need me more…" Electricity said. "You're this sick. How can you give more electricity to the refrigerator and the air conditioner? What you need is rest." The flame said to electricity with pity. "I think you're right, flame! Maybe this is as far as I can go." Electricity thought the flame's words were right.</p>
+                    </div>
+                </div>
+
+                <!-- Audio Section 7 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(7)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 7</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>"그래, 네가 이렇게 아픈 것도, 오늘 일이 걱정되는 것도<br>네가 할 수 없다고 느끼고 있기 때문이야!"<br>불꽃이 탁탁 튀며 말했어요.<br>"그래? 만약에 말이야, <br>내가 할 수 없다고 느끼는 것을 해낸다면 어떤 기분일까?"<br>전기가 불꽃에게 물었어요.<br>"……어, 그건. 그러니까 말이지……."<br>불꽃은 아무 말도 하지 못했어요.<br>'할 수 없다고 생각한 일을 해냈을 땐 어떤 기분일까?'<br>동쪽 하늘이 조금씩 밝아오자 전기는 벌떡 일어났어요.<br>
+                        <img src="Img/dawn.png" alt="새벽이 밝아오는 하늘" class="story-image"></p>
+                        <p class="translation">"Yes, the reason you're sick and worried about today is because you feel you can't do it!" The flame crackled as it spoke. "Really? But what if I did something I thought I couldn't do—how would that feel?" Electricity asked the flame. "Well, um… that is…" The flame couldn't answer. "What if I succeeded in doing what I thought I couldn't?" As the eastern sky brightened, electricity suddenly stood up.</p>
+                    </div>
+                </div>
+
+                <!-- Audio Section 8 -->
+                <div class="audio-section">
+                    <div class="audio-header">
+                        <button class="play-button" onclick="playAudio(8)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <span class="audio-title">Section 8</span>
+                    </div>
+                    <div class="audio-text">
+                        <p>가로등이 반짝!<br>집집마다 불이 반짝반짝!<br>새로운 아침이 시작되었어요.<br>냉장고와 에어컨은 여느 때보다 더 큰 소리를 내며<br>차가운 바람을 일으키기 시작했어요.</p>
+                        <p class="translation">The streetlight went blink! Lights twinkled in every house! A new morning had begun. The refrigerator and air conditioner made louder sounds than usual and started blowing cold air.</p>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button class="secondary-button" onclick="goToPage(1)">Previous</button>
+                    <button class="primary-button" onclick="goToPage(3)">Next</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3: Vocabulary & Grammar - 전체 어휘와 문법 -->
+        <div class="page" id="page3">
+            <div class="page-content">
+                <h1 class="page-heading">Vocabulary & Grammar</h1>
+                
+                <!-- 핵심 표현 -->
+                <div class="section">
+                    <h3>Key Expression 1</h3>
+                    <div class="key-expression">
+                        <p class="expression-kr"><strong>"왜 나는 쉴 틈이 없을까?"</strong></p>
+                        <p class="translation">"Why I don't ever have time to rest?"</p>
+                        <p class="grammar-explanation">Meaning: No time to rest, too busy</p>
+                        <p class="example">Example: 요즘 너무 바빠서 쉴 틈이 없어요.</p>
+                        <p class="grammar-rule">Grammar: "~은/는 틈이 없다" = no time/opportunity to do</p>
+                    </div>
+                </div>
+
+                <img src="Img/niche.png" alt="Key Expression Visual" class="story-image">
+
+                <div class="section">
+                    <h3>Key Expression 2</h3>
+                    <div class="key-expression">
+                        <p class="expression-kr"><strong>"나도 누군가의 품에 안겨 편안히 쉬고 싶다"</strong></p>
+                        <p class="translation">"I also want to rest comfortably in someone's arms"</p>
+                        <p class="grammar-explanation">Meaning: Want to receive comfort and security</p>
+                        <p class="example">Example: 아기는 엄마 품에 안겨 잠들었다.</p>
+                        <p class="grammar-rule">Grammar: "품" culturally symbolizes stability, love, protection</p>
+                    </div>
+                </div>
+
+                <img src="Img/resting.png" alt="Resting visual" class="story-image">
+
+                <!-- 어휘 목록 -->
+                <div class="section">
+                    <h3>Part 1 Vocabulary</h3>
+                    <div class="vocab-list">
+                        <div class="vocab-item"><span class="vocab-kr">잔잔하다</span><span class="vocab-en">calm, quiet, gentle</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">골아떨어지다</span><span class="vocab-en">to fall fast asleep</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">캄캄하다</span><span class="vocab-en">completely dark</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">푸르스름하다</span><span class="vocab-en">bluish, slightly blue</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">졸다 (졸고 있다)</span><span class="vocab-en">to doze (progressive form)</span></div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Part 2 Vocabulary</h3>
+                    <div class="vocab-list">
+                        <div class="vocab-item"><span class="vocab-kr">잠꼬대</span><span class="vocab-en">sleep talking</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">꿈꾸다</span><span class="vocab-en">to dream</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">준비하다</span><span class="vocab-en">to prepare</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">푹푹찌다</span><span class="vocab-en">swelteringly hot</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">피곤하다</span><span class="vocab-en">to be tired</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">감기기운</span><span class="vocab-en">signs of a cold</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">된통</span><span class="vocab-en">badly, severely</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">바쁘다</span><span class="vocab-en">to be busy</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">내일부터</span><span class="vocab-en">from tomorrow</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">틈</span><span class="vocab-en">a short break, a chance</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">품</span><span class="vocab-en">arms, bosom</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">안기다</span><span class="vocab-en">to be embraced</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">갈망하다</span><span class="vocab-en">to long for</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">존재</span><span class="vocab-en">existence, being</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">지치다</span><span class="vocab-en">to be exhausted</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">위로하다</span><span class="vocab-en">to comfort</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">바라다</span><span class="vocab-en">to wish, to hope</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">휴식</span><span class="vocab-en">rest, break</span></div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Part 3 Vocabulary</h3>
+                    <div class="vocab-list">
+                        <div class="vocab-item"><span class="vocab-kr">새벽</span><span class="vocab-en">dawn, early morning</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">확끈거리다</span><span class="vocab-en">to feel hot, burn</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">욱신욱신</span><span class="vocab-en">aching, throbbing</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">부르르 떨다</span><span class="vocab-en">to shiver, tremble</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">식은땀</span><span class="vocab-en">cold sweat</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">일어나다</span><span class="vocab-en">to get up, stand up</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">다그치다</span><span class="vocab-en">to urge, push</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">버티다</span><span class="vocab-en">to endure, hold on</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">이마</span><span class="vocab-en">forehead</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">전율하다</span><span class="vocab-en">to shudder, tremble</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">곱씹다</span><span class="vocab-en">to chew over, mull over</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">해내다</span><span class="vocab-en">to accomplish, succeed</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">동쪽</span><span class="vocab-en">the east</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">밝아오다</span><span class="vocab-en">to brighten, grow light</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">벌떡</span><span class="vocab-en">suddenly, vigorously</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">일어서다</span><span class="vocab-en">to stand up, rise</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">희망</span><span class="vocab-en">hope</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">용기</span><span class="vocab-en">courage</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">절망</span><span class="vocab-en">despair</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">순간</span><span class="vocab-en">moment</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">번쩍 (번쩍번쩍)</span><span class="vocab-en">to flash, twinkle</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">집집마다</span><span class="vocab-en">every house</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">시작되다</span><span class="vocab-en">to begin, start</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">여느때보다</span><span class="vocab-en">more than usual</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">소리를내다</span><span class="vocab-en">to make a sound</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">차갑다</span><span class="vocab-en">to be cold</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">일으키다</span><span class="vocab-en">to cause, raise</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">활기차다</span><span class="vocab-en">to be lively, energetic</span></div>
+                        <div class="vocab-item"><span class="vocab-kr">본격적으로</span><span class="vocab-en">in earnest, in full scale</span></div>
+                    </div>
+                </div>
+
+                <img src="Img/radio.png" alt="Radio visual" class="story-image">
+
+                <!-- 문법 포인트 -->
+                <div class="section">
+                    <h3>Important Grammar</h3>
+                    <div class="grammar-item">
+                        <strong>Progressive tense: "~고 있다"</strong>
+                        <p>"졸고 있었다" = was dozing</p>
+                        <p>Shows ongoing actions.</p>
+                    </div>
+                    <div class="grammar-item">
+                        <strong>Question word: "왜"</strong>
+                        <p>"왜 나는 쉴 틈이 없을까?"</p>
+                        <p>Used when asking for reasons.</p>
+                    </div>
+                    <div class="grammar-item">
+                        <strong>Conditional: "~면 어떨까"</strong>
+                        <p>"내가 할 수 없다고 생각한 일을 했다면 어떨까?"</p>
+                        <p>Shows hypothetical meaning.</p>
+                    </div>
+                    <div class="grammar-item">
+                        <strong>Suffix: "~스름하다"</strong>
+                        <p>푸르스름하다 = slightly blue</p>
+                        <p>The "~스름하다" suffix means "slightly" or "somewhat".</p>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button class="secondary-button" onclick="goToPage(2)">Previous</button>
+                    <button class="primary-button" onclick="goToPage(4)">Next</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 4: Quiz & Cultural Understanding -->
+        <div class="page" id="page4">
+            <div class="page-content">
+                <h1 class="page-heading">Understanding Check & Cultural Insight</h1>
+                
+                <img src="Img/culture.png" alt="Cultural Insight Visual" class="story-image">
+                
+                <!-- Quiz Section -->
+                <div class="section">
+                    <h3>Understanding Check</h3>
+                    
+                    <div class="quiz-item" id="quiz1">
+                        <p class="quiz-question">1. Why did Electricity think it had no time to rest?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(1, this, false)">Because there was less work than usual</button>
+                            <button class="quiz-option" onclick="selectAnswer(1, this, true)">Because there was more work than usual</button>
+                            <button class="quiz-option" onclick="selectAnswer(1, this, false)">Because it was free</button>
+                        </div>
+                        <div class="quiz-result" id="result1"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz2">
+                        <p class="quiz-question">2. What does the expression "want to be embraced in someone's arms" mean?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(2, this, true)">Want to receive comfort and security</button>
+                            <button class="quiz-option" onclick="selectAnswer(2, this, false)">Want to sleep</button>
+                            <button class="quiz-option" onclick="selectAnswer(2, this, false)">Want to work</button>
+                        </div>
+                        <div class="quiz-result" id="result2"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz3">
+                        <p class="quiz-question">3. Why did Electricity get up at dawn?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(3, this, true)">Because it wanted to challenge itself</button>
+                            <button class="quiz-option" onclick="selectAnswer(3, this, false)">Because it wanted to be lazy</button>
+                            <button class="quiz-option" onclick="selectAnswer(3, this, false)">Because it wanted to rest</button>
+                        </div>
+                        <div class="quiz-result" id="result3"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz4">
+                        <p class="quiz-question">4. What does "no time to rest" mean?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(4, this, true)">No time to rest</button>
+                            <button class="quiz-option" onclick="selectAnswer(4, this, false)">Rest is not good</button>
+                            <button class="quiz-option" onclick="selectAnswer(4, this, false)">There is time</button>
+                        </div>
+                        <div class="quiz-result" id="result4"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz5">
+                        <p class="quiz-question">5. What is characteristic of Korean morning culture?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(5, this, true)">Starts quickly and energetically</button>
+                            <button class="quiz-option" onclick="selectAnswer(5, this, false)">Starts slowly and leisurely</button>
+                            <button class="quiz-option" onclick="selectAnswer(5, this, false)">Starts late</button>
+                        </div>
+                        <div class="quiz-result" id="result5"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz6">
+                        <p class="quiz-question">6. What does "곯아떨어지다" mean?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(6, this, true)">To fall into deep sleep</button>
+                            <button class="quiz-option" onclick="selectAnswer(6, this, false)">To wake up</button>
+                            <button class="quiz-option" onclick="selectAnswer(6, this, false)">To get up</button>
+                        </div>
+                        <div class="quiz-result" id="result6"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz7">
+                        <p class="quiz-question">7. What kind of weather does "푹푹 찌는 더위" mean?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(7, this, true)">Very hot weather</button>
+                            <button class="quiz-option" onclick="selectAnswer(7, this, false)">Cool weather</button>
+                            <button class="quiz-option" onclick="selectAnswer(7, this, false)">Cold weather</button>
+                        </div>
+                        <div class="quiz-result" id="result7"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz8">
+                        <p class="quiz-question">8. What advice did the flame give to Electricity?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(8, this, true)">You need rest</button>
+                            <button class="quiz-option" onclick="selectAnswer(8, this, false)">Do more work</button>
+                            <button class="quiz-option" onclick="selectAnswer(8, this, false)">Give up</button>
+                        </div>
+                        <div class="quiz-result" id="result8"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz9">
+                        <p class="quiz-question">9. What does "욱신욱신 아프다" feel like?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(9, this, true)">Aching and throbbing in many places</button>
+                            <button class="quiz-option" onclick="selectAnswer(9, this, false)">Light pain</button>
+                            <button class="quiz-option" onclick="selectAnswer(9, this, false)">No pain</button>
+                        </div>
+                        <div class="quiz-result" id="result9"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz10">
+                        <p class="quiz-question">10. What emotions did Electricity feel at dawn?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(10, this, true)">Tired and sick but wanted to challenge</button>
+                            <button class="quiz-option" onclick="selectAnswer(10, this, false)">Happy</button>
+                            <button class="quiz-option" onclick="selectAnswer(10, this, false)">Indifferent</button>
+                        </div>
+                        <div class="quiz-result" id="result10"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz11">
+                        <p class="quiz-question">11. What does "잠꼬대" mean?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(11, this, true)">To talk while sleeping</button>
+                            <button class="quiz-option" onclick="selectAnswer(11, this, false)">To sleep deeply</button>
+                            <button class="quiz-option" onclick="selectAnswer(11, this, false)">To not sleep</button>
+                        </div>
+                        <div class="quiz-result" id="result11"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz12">
+                        <p class="quiz-question">12. What did Electricity do in winter?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(12, this, true)">Running heaters, lighting streetlights, operating rice cookers</button>
+                            <button class="quiz-option" onclick="selectAnswer(12, this, false)">Only cooling</button>
+                            <button class="quiz-option" onclick="selectAnswer(12, this, false)">Only resting</button>
+                        </div>
+                        <div class="quiz-result" id="result12"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz13">
+                        <p class="quiz-question">13. Why did cold sweat flow?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(13, this, true)">Because it was sick and struggling</button>
+                            <button class="quiz-option" onclick="selectAnswer(13, this, false)">Because it was happy</button>
+                            <button class="quiz-option" onclick="selectAnswer(13, this, false)">Because it was hot</button>
+                        </div>
+                        <div class="quiz-result" id="result13"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz14">
+                        <p class="quiz-question">14. What does "벌떡 일어났다" mean?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(14, this, true)">Suddenly stood up</button>
+                            <button class="quiz-option" onclick="selectAnswer(14, this, false)">Slowly got up</button>
+                            <button class="quiz-option" onclick="selectAnswer(14, this, false)">Hesitantly got up</button>
+                        </div>
+                        <div class="quiz-result" id="result14"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz15">
+                        <p class="quiz-question">15. What did Electricity decide?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(15, this, true)">To accomplish what it thought it couldn't do</button>
+                            <button class="quiz-option" onclick="selectAnswer(15, this, false)">To give up</button>
+                            <button class="quiz-option" onclick="selectAnswer(15, this, false)">To rest</button>
+                        </div>
+                        <div class="quiz-result" id="result15"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz16">
+                        <p class="quiz-question">16. What changed when morning began?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(16, this, true)">All lights turned on and life began</button>
+                            <button class="quiz-option" onclick="selectAnswer(16, this, false)">All lights turned off</button>
+                            <button class="quiz-option" onclick="selectAnswer(16, this, false)">Nothing changed</button>
+                        </div>
+                        <div class="quiz-result" id="result16"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz17">
+                        <p class="quiz-question">17. What does the expression "번쩍번쩍" mean?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(17, this, true)">Twinkling and sparkling appearance</button>
+                            <button class="quiz-option" onclick="selectAnswer(17, this, false)">Dark and gloomy appearance</button>
+                            <button class="quiz-option" onclick="selectAnswer(17, this, false)">Quiet appearance</button>
+                        </div>
+                        <div class="quiz-result" id="result17"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz18">
+                        <p class="quiz-question">18. What did the flame mean by "feeling like you can't do it"?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(18, this, true)">Thinking it couldn't do today's work</button>
+                            <button class="quiz-option" onclick="selectAnswer(18, this, false)">Thinking it could do everything</button>
+                            <button class="quiz-option" onclick="selectAnswer(18, this, false)">Thinking it would be easy</button>
+                        </div>
+                        <div class="quiz-result" id="result18"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz19">
+                        <p class="quiz-question">19. What time did Electricity like?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(19, this, true)">Time after everyone fell asleep</button>
+                            <button class="quiz-option" onclick="selectAnswer(19, this, false)">When everyone was awake</button>
+                            <button class="quiz-option" onclick="selectAnswer(19, this, false)">When working</button>
+                        </div>
+                        <div class="quiz-result" id="result19"></div>
+                    </div>
+
+                    <div class="quiz-item" id="quiz20">
+                        <p class="quiz-question">20. What is the theme of this story?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="selectAnswer(20, this, true)">Spirit of challenge and overcoming</button>
+                            <button class="quiz-option" onclick="selectAnswer(20, this, false)">Giving up is best</button>
+                            <button class="quiz-option" onclick="selectAnswer(20, this, false)">Importance of laziness</button>
+                        </div>
+                        <div class="quiz-result" id="result20"></div>
+                    </div>
+                </div>
+
+                <img src="Img/understading.png" alt="Understanding Visual" class="story-image">
+
+                <!-- Cultural Understanding -->
+                <div class="review-card">
+                    <h3>Cultural Understanding</h3>
+                    
+                    <h4>"No Time to Rest" in Korean Society</h4>
+                    <p>The expression "no time to rest" reflects the busy nature of Korean society. It shows the strong work-centered culture.</p>
+                    
+                    <h4>Symbolism of "품" (Arms/Bosom)</h4>
+                    <p>In Korean culture, "품" symbolizes stability, love, and protection. This expression represents not just physical embrace but psychological comfort and security.</p>
+                    
+                    <h4>Meaning of Dawn</h4>
+                    <p>In Korean culture, dawn is not just a time but represents new beginnings and hope. Like the expression "dawn-like bright hope," dawn evokes emotions of challenging again and having hope.</p>
+
+                    <h4>Korean Winter Culture</h4>
+                    <p>Korean winters are long and cold. That's why electrical appliances like heaters, electric mats, and rice cookers are widely used. This shows Korean winter life and the importance of electricity.</p>
+
+                    <h4>Spirit of Challenge</h4>
+                    <p>In Korean society, "spirit of challenge" is highly valued. Accomplishing what seems impossible brings pride and achievement. Electricity's question reflects Korean values.</p>
+
+                    <h4>Understanding Differences</h4>
+                    <p>Some cultures value rest more than diligence. While diligence is a virtue in Korea, the importance of balance is also being emphasized recently.</p>
+                </div>
+
+                <!-- 학습 요약 -->
+                <div class="review-card">
+                    <h3>Learning Summary</h3>
+                    <ul class="review-list">
+                        <li>Key expressions: "no time to rest", "be embraced in someone's arms", "challenge"</li>
+                        <li>Grammar: Progressive tense, question words, conditional, adverbs</li>
+                        <li>Vocabulary: Learning 50+ important words</li>
+                        <li>Culture: Understanding Korean work-centered culture, symbolism of dawn, spirit of challenge</li>
+                    </ul>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button class="secondary-button" onclick="goToPage(3)">Previous</button>
+                    <button class="primary-button" onclick="goToPage(5)">Next</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 5: Speaking Test -->
+        <div class="page" id="page5">
+            <div class="page-content">
+                <h1 class="page-heading">My Speaking Test</h1>
+                
+                <img src="Img/upload.png" alt="Upload Visual" class="story-image">
+                
+                <!-- Audio Upload Section -->
+                <div class="section">
+                    <h3>Audio File Upload</h3>
+                    
+                    <div class="upload-container">
+                        <p class="instruction-text">Please record and upload a sentence that comes to mind from the story</p>
+                        
+                        <div class="file-upload-area">
+                            <input type="file" id="audioFileInput" accept="audio/*" style="display: none;" onchange="handleAudioUpload(event)">
+                            <button class="primary-button" onclick="document.getElementById('audioFileInput').click()">
+                                📁 Select Audio File
+                            </button>
+                            <p id="fileName" class="file-name"></p>
+                        </div>
+                        
+                        <div id="uploadedFile" class="uploaded-file" style="display: none;">
+                            <p class="sentence-label">Uploaded File:</p>
+                            <p id="fileNameDisplay" class="sentence-content"></p>
+                            <audio id="audioPlayer" controls style="width: 100%; margin-top: 12px;"></audio>
+                            <button class="secondary-button" onclick="removeFile()" style="margin-top: 12px;">Remove File</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Evaluation Section -->
+                <div class="section">
+                    <h3>Fluency Assessment</h3>
+                    
+                    <div class="evaluation-container">
+                        <div class="comparison-area" style="display: none;" id="comparisonArea">
+                            <p class="sentence-label">Original Text:</p>
+                            <p class="sentence-content">전기도 안녕히 주무세요 하고 인사했고, 밖의 가로등은 깜빡이며 꺼졌다.</p>
+                            <p class="sentence-label" style="margin-top: 16px;">Recognized Text:</p>
+                            <p class="sentence-content" id="recognizedSentence">Waiting...</p>
+                        </div>
+                        <button class="primary-button" onclick="evaluateSpeech()">Start Assessment</button>
+                        <div id="evaluationResult" class="evaluation-result"></div>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="navigation-buttons">
+                    <button class="secondary-button" onclick="goToPage(4)">Previous</button>
+                    <button class="primary-button" onclick="goToPage(6)">Dashboard</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 6: Learning Dashboard -->
+        <div class="page" id="page6">
+            <div class="page-content">
+                <h1 class="page-heading">My Learning Dashboard</h1>
+                
+                <img src="Img/culture.png" alt="Dashboard Visual" class="story-image">
+                
+                <!-- Statistics Overview -->
+                <div class="section">
+                    <h3>Learning Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h4>Total Visits</h4>
+                            <div class="stat-number" id="totalVisits">0</div>
+                            <p class="stat-description">Times you've opened this app</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Audio Plays</h4>
+                            <div class="stat-number" id="totalAudioPlays">0</div>
+                            <p class="stat-description">Audio files you've listened to</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Speaking Tests</h4>
+                            <div class="stat-number" id="totalSpeakingTests">0</div>
+                            <p class="stat-description">Pronunciation assessments completed</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Learning Streak</h4>
+                            <div class="stat-number" id="learningStreak">0</div>
+                            <p class="stat-description">Days in a row</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pronunciation Progress -->
+                <div class="section">
+                    <h3>Pronunciation Progress</h3>
+                    <div class="progress-chart">
+                        <canvas id="pronunciationChart" width="400" height="200"></canvas>
+                    </div>
+                    <div class="score-summary">
+                        <div class="score-item">
+                            <span class="score-label">Latest Score:</span>
+                            <span class="score-value" id="latestScore">-</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="score-label">Best Score:</span>
+                            <span class="score-value" id="bestScore">-</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="score-label">Average Score:</span>
+                            <span class="score-value" id="averageScore">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Difficult Sentences Log -->
+                <div class="section">
+                    <h3>Difficult Sentences</h3>
+                    <p class="instruction-text">Sentences you found challenging and want to review later</p>
+                    <div class="difficult-sentences-container">
+                        <div id="difficultSentencesList" class="sentences-list">
+                            <p class="empty-state">No difficult sentences saved yet. Click "Add to Review" on any sentence while reading!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Favorite Sections -->
+                <div class="section">
+                    <h3>Favorite Sections</h3>
+                    <p class="instruction-text">Sections you've listened to most frequently</p>
+                    <div class="favorites-container">
+                        <div id="favoriteSectionsList" class="favorites-list">
+                            <p class="empty-state">No favorite sections yet. Keep listening to build your favorites!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Goals -->
+                <div class="section">
+                    <h3>Learning Goals</h3>
+                    <div class="goals-container">
+                        <div class="goal-item">
+                            <div class="goal-progress">
+                                <div class="goal-bar">
+                                    <div class="goal-fill" id="goal1Fill" style="width: 0%"></div>
+                                </div>
+                                <span class="goal-percentage" id="goal1Percent">0%</span>
+                            </div>
+                            <p class="goal-text">Complete all story sections</p>
+                        </div>
+                        <div class="goal-item">
+                            <div class="goal-progress">
+                                <div class="goal-bar">
+                                    <div class="goal-fill" id="goal2Fill" style="width: 0%"></div>
+                                </div>
+                                <span class="goal-percentage" id="goal2Percent">0%</span>
+                            </div>
+                            <p class="goal-text">Achieve 80+ pronunciation score</p>
+                        </div>
+                        <div class="goal-item">
+                            <div class="goal-progress">
+                                <div class="goal-bar">
+                                    <div class="goal-fill" id="goal3Fill" style="width: 0%"></div>
+                                </div>
+                                <span class="goal-percentage" id="goal3Percent">0%</span>
+                            </div>
+                            <p class="goal-text">Complete all quiz questions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="navigation-buttons">
+                    <button class="secondary-button" onclick="goToPage(5)">Previous</button>
+                    <button class="primary-button" onclick="goToPage(1)">Start Over</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Indicator -->
+    <footer class="footer">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="page-indicator">
+            <span id="currentPage">1</span> / <span id="totalPages">5</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
