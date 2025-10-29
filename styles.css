@@ -290,6 +290,7 @@ body {
   margin: 0 auto 16px;
   display: block;
   border-radius: var(--radius);
+  animation: bounce 2s ease-in-out infinite;
 }
 
 .intro-box p {
@@ -389,6 +390,30 @@ body {
   display: block;
   margin: 16px auto;
   border-radius: var(--radius);
+}
+
+.dizzy-image {
+  animation: shake-horizontal 2s ease-in-out infinite;
+}
+
+/* 2페이지의 모든 이미지에 좌우 흔들림 애니메이션 적용 */
+#page2 .story-image {
+  animation: shake-horizontal 2s ease-in-out infinite;
+}
+
+/* 3페이지의 모든 이미지에 위아래 바운스 애니메이션 적용 */
+#page3 .story-image {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+/* 4페이지의 모든 이미지에 좌우 흔들림 애니메이션 적용 */
+#page4 .story-image {
+  animation: shake-horizontal 2s ease-in-out infinite;
+}
+
+/* 5페이지의 모든 이미지에 위아래 바운스 애니메이션 적용 */
+#page5 .story-image {
+  animation: bounce 2s ease-in-out infinite;
 }
 
 .entire-text p {
@@ -631,6 +656,17 @@ body {
   50% { opacity: 0.3; }
 }
 
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes shake-horizontal {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
+
 /* 애니메이션 클래스 */
 .quiz-result.retry {
   animation: shake 0.6s ease-in-out;
@@ -833,6 +869,102 @@ body {
 
 .evaluation-result {
   margin-top: 16px;
+}
+
+/* 점수 표시 슬롯 스타일 */
+.score-display {
+  margin-top: 24px;
+  background-color: var(--card);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.score-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.score-header h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.score-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.score-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px rgba(59, 130, 246, 0.3);
+  position: relative;
+}
+
+.score-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+  line-height: 1;
+}
+
+.score-unit {
+  font-size: 20px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 4px;
+}
+
+.score-details {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.score-detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: var(--secondary);
+  border-radius: 8px;
+  border-left: 3px solid var(--primary);
+}
+
+.detail-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.detail-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.score-feedback {
+  margin-top: 20px;
+  padding: 16px;
+  background-color: var(--secondary);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
 }
 
 .evaluation-box {

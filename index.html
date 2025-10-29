@@ -83,7 +83,7 @@
                         
                         <p>"드르르릉~ 쿠울쿨~" 집 안이 불빛 하나 없이 깜깜해요.<br>벽에 깊이 박힌 냉장고의 코 고는 소리만 들려요.<br>푸르스름한 형광등도 눈을 감고 졸고 있어요.</p>
                         
-                        <img src="Img/dizzy.png" alt="졸고 있는 형광등" class="story-image">
+                        <img src="Img/dizzy.png" alt="졸고 있는 형광등" class="story-image dizzy-image">
                         
                         <p>"아음~, 나도 이제 자야겠어. 그럼 모두 안녕~"<br>전기가 인사를 하자, 창문 너머 가로등이 졸음에 겨운 듯 두세 번 깜박이다 꺼졌어요.<br>방 안은 더욱더 깜깜해졌어요.</p>
                         
@@ -151,7 +151,7 @@
                     </div>
                     <div class="audio-text">
                         <p>"지지직~ 지지직~" 잔잔한 노래를 들려주던 라디오마저 <br>곯아떨어진 것 같아요.<br>깊은 밤이에요.<br>"드르르릉~ 쿠울쿨~" 집 안이 불빛 하나 없이 깜깜해요.<br>벽에 깊이 박힌 냉장고의 코 고는 소리만 들려요.<br>푸르스름한 형광등도 눈을 감고 졸고 있어요.<br>
-                        <img src="Img/dizzy.png" alt="졸고 있는 형광등" class="story-image"><br>
+                        <img src="Img/dizzy.png" alt="졸고 있는 형광등" class="story-image dizzy-image"><br>
                         "아음~, 나도 이제 자야겠어. 그럼 모두 안녕~"<br>전기가 인사를 하자, 창문 너머 가로등이 <br>졸음에 겨운 듯 두세 번 깜박이다 꺼졌어요.<br>방 안은 더욱더 깜깜해졌어요.</p>
                         <p class="translation">"Bzzzt, bzzzt—" Even the radio that was playing soft music has fallen asleep. It is late night. "Snore… snore…" The house is completely dark without a single light. All you can hear is the refrigerator snoring inside the wall. The bluish fluorescent light is dozing with its eyes closed. "Yawn, I should sleep now. Good night, everyone" When electricity said goodbye, the streetlight outside the window blinked sleepily a few times and then went out. The room became even darker.</p>
                     </div>
@@ -718,6 +718,35 @@
                             <p class="sentence-content" id="recognizedSentence">Waiting...</p>
                         </div>
                         <button class="primary-button" onclick="evaluateSpeech()">Start Assessment</button>
+                        
+                        <!-- 점수 표시 슬롯 -->
+                        <div id="scoreDisplay" class="score-display" style="display: none;">
+                            <div class="score-header">
+                                <h4>Fluency Score</h4>
+                            </div>
+                            <div class="score-main">
+                                <div class="score-circle">
+                                    <span class="score-number" id="totalScoreDisplay">0</span>
+                                    <span class="score-unit">%</span>
+                                </div>
+                                <div class="score-details">
+                                    <div class="score-detail-item">
+                                        <span class="detail-label">Accuracy</span>
+                                        <span class="detail-value" id="accuracyScore">0%</span>
+                                    </div>
+                                    <div class="score-detail-item">
+                                        <span class="detail-label">Naturalness</span>
+                                        <span class="detail-value" id="naturalnessScore">0%</span>
+                                    </div>
+                                    <div class="score-detail-item">
+                                        <span class="detail-label">Pronunciation</span>
+                                        <span class="detail-value" id="pronunciationScore">0%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="score-feedback" id="scoreFeedback"></div>
+                        </div>
+                        
                         <div id="evaluationResult" class="evaluation-result"></div>
                     </div>
                 </div>
@@ -857,7 +886,7 @@
             <div class="progress-fill" id="progressFill"></div>
         </div>
         <div class="page-indicator">
-            <span id="currentPage">1</span> / <span id="totalPages">5</span>
+            <span id="currentPage">1</span> / <span id="totalPages">6</span>
         </div>
     </footer>
 

@@ -300,6 +300,10 @@ async function evaluateSpeech() {
 
   const targetText = "전기도 안녕히 주무세요 하고 인사했고, 밖의 가로등은 깜빡이며 꺼졌다.";
   const evaluationResult = document.getElementById('evaluationResult');
+  const scoreDisplay = document.getElementById('scoreDisplay');
+  
+  // 점수 표시 슬롯 숨기기
+  scoreDisplay.style.display = 'none';
   
   // 로딩 표시
   evaluationResult.innerHTML = `
@@ -355,16 +359,19 @@ async function evaluateSpeech() {
       // 원문과 비교하여 점수 계산
       const scores = calculateScores(recognizedText, targetText);
       
+      // 점수 표시 슬롯에 점수 표시
+      const scoreDisplay = document.getElementById('scoreDisplay');
+      scoreDisplay.style.display = 'block';
+      document.getElementById('totalScoreDisplay').textContent = scores.total;
+      document.getElementById('accuracyScore').textContent = scores.accuracy + '%';
+      document.getElementById('naturalnessScore').textContent = scores.naturalness + '%';
+      document.getElementById('pronunciationScore').textContent = scores.pronunciation + '%';
+      document.getElementById('scoreFeedback').textContent = scores.feedback;
+      
+      // 평가 결과는 간단하게 표시
       evaluationResult.innerHTML = `
         <div class="evaluation-box">
-          <h4>평가 결과</h4>
-          <div class="score-box">
-            <p>정확도: <strong>${scores.accuracy}%</strong></p>
-            <p>자연스러움: <strong>${scores.naturalness}%</strong></p>
-            <p>발음: <strong>${scores.pronunciation}%</strong></p>
-            <p>종합 점수: <strong style="font-size: 18px;">${scores.total}%</strong></p>
-          </div>
-          <p class="feedback">${scores.feedback}</p>
+          <p style="color: var(--text-muted); font-size: 14px; margin-top: 12px;">평가가 완료되었습니다. 위의 점수를 확인해주세요.</p>
         </div>
       `;
       
