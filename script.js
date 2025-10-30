@@ -117,34 +117,54 @@ function retryQuiz(quizNum) {
   result.className = 'quiz-result';
 }
 
-// 터치 스와이프 제스처 지원 (선택사항)
+// 터치 스와이프 제스처 지원 (모바일 스크롤과 충돌 방지)
 let touchStartX = 0;
+let touchStartY = 0;
 let touchEndX = 0;
+let touchEndY = 0;
 
 document.addEventListener('touchstart', (e) => {
-  touchStartX = e.changedTouches[0].screenX;
+  const touch = e.changedTouches[0];
+  touchStartX = touch.screenX;
+  touchStartY = touch.screenY;
 });
 
 document.addEventListener('touchend', (e) => {
-  touchEndX = e.changedTouches[0].screenX;
-  handleSwipe();
+  const touch = e.changedTouches[0];
+  touchEndX = touch.screenX;
+  touchEndY = touch.screenY;
+  handleSwipe(e);
 });
 
-function handleSwipe() {
-  const swipeThreshold = 50;
-  const diff = touchStartX - touchEndX;
-  
-  if (Math.abs(diff) > swipeThreshold) {
-    if (diff > 0) {
-      // 왼쪽으로 스와이프 (다음 페이지)
-      if (currentPage < totalPages) {
-        goToPage(currentPage + 1);
-      }
-    } else {
-      // 오른쪽으로 스와이프 (이전 페이지)
-      if (currentPage > 1) {
-        goToPage(currentPage - 1);
-      }
+function handleSwipe(e) {
+  // 페이지 4(퀴즈)에서는 스와이프 네비게이션 비활성화
+  if (currentPage === 4) return;
+
+  const horizontalDiff = touchStartX - touchEndX;
+  const verticalDiff = touchStartY - touchEndY;
+
+  const horizontalDistance = Math.abs(horizontalDiff);
+  const verticalDistance = Math.abs(verticalDiff);
+
+  // 스와이프 판정 기준: 가로 이동이 세로 이동보다 충분히 크고, 최소 거리 충족
+  const distanceThreshold = 70; // 최소 가로 이동 픽셀
+  const dominanceRatio = 1.8;   // 가로/세로 우세 비율
+
+  const isHorizontalSwipe =
+    horizontalDistance > distanceThreshold &&
+    horizontalDistance > verticalDistance * dominanceRatio;
+
+  if (!isHorizontalSwipe) return;
+
+  if (horizontalDiff > 0) {
+    // 왼쪽으로 스와이프 (다음 페이지)
+    if (currentPage < totalPages) {
+      goToPage(currentPage + 1);
+    }
+  } else {
+    // 오른쪽으로 스와이프 (이전 페이지)
+    if (currentPage > 1) {
+      goToPage(currentPage - 1);
     }
   }
 }
